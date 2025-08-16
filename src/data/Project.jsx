@@ -8,15 +8,15 @@ export const projects = [
   },
   {
     id: 2,
-    title: "E-Commerce App",
-    description:
-      "An e-commerce application using React, Redux, and Tailwind CSS.",
+    title: "Image Detection",
+    description: "An image detection application using Python and Opencv.",
     link: "https://example.com",
   },
   {
     id: 3,
-    title: "Blog Platform",
-    description: "A blog platform built with Next.js and Tailwind CSS.",
+    title: "Movie Streaming",
+    description:
+      "A movie streaming platform built with Next.js and Tailwind CSS.",
     link: "https://example.com",
   },
 ];
