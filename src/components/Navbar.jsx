@@ -1,6 +1,6 @@
 export default function Navbar() {
   return (
-    <nav className="flex justify-between items-center px-8 py-4 bg-gray-800">
+    <nav className="fixed top-0 left-0 w-full flex justify-between items-center px-8 py-4 bg-dark-slate-800 text-white z-50">
       <h1 className="text-xl font-bold">MyPortfolio</h1>
       <ul className="flex gap-6">
         <li>
